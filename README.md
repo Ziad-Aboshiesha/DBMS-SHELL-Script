@@ -26,7 +26,7 @@ git clone https://github.com/Ziad-Aboshiesha/DBMS-SHELL-Script.git
 cd "DBMS-SHELL Script"
 chmod +x script.sh
 ./script.sh
-
+```
 ## Contact
 
 - **LinkedIn**: [Ziad Mohamed](https://www.linkedin.com/in/ziad-mohamed-029b69281/)
