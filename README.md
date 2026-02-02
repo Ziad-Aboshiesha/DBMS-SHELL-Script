@@ -22,7 +22,25 @@ A terminal-based Database Management System (DBMS) implemented using **Bash shel
 Clone the repository, make the script executable, and run it:
 
 ```bash
-git clone 
+git clone https://github.com/Ziad-Aboshiesha/DBMS-SHELL-Script.git
 cd "DBMS-SHELL Script"
-chmod +x dbms.sh
-./dbms.sh
+chmod +x script.sh
+./script.sh
+
+## Contact
+
+- **LinkedIn**: [Ziad Mohamed](https://www.linkedin.com/in/ziad-mohamed-029b69281/)
+- [![LinkedIn](https://img.icons8.com/color/48/000000/linkedin.png)](https://www.linkedin.com/in/ziad-mohamed-029b69281/)
+- **Gmail**: ziadaboshiesha2@gmail.com
+- [![LinkedIn](https://img.icons8.com/color/48/000000/gmail.png)](mailto:ziadaboshiesha2@gmail.com)
+
+
+
+Feel free to reach out to me for any questions or discussions related to coding challenges, algorithms, or anything else!
+
+
+
+  
+
+
+Happy coding! 🚀
